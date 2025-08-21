@@ -60,6 +60,7 @@ body{
     padding: 10px 20px;
     background: rgb(48, 118, 249);
     cursor: pointer;
+    border-radius: 20px;
 }
 @media screen and (max-width:650px) {
     .container{
@@ -70,4 +71,5 @@ body{
         max-width: 80vw;
         
     }
+
 }
